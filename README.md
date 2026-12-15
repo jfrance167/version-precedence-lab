@@ -6,7 +6,7 @@ A local SemVer 2.0.0 teaching tool distinguishes precedence equality from litera
 - [Research](RESEARCH.md): primary standards, inspected candidates and build recommendation.
 - [State](STATE.md): authorization, completed research and next step.
 - [Tasks](tasks/todo.md): staged checklist.
-- [Draft review](research/worker-review.md): rejected local and empty free-remote attempts.
+- The local draft and empty remote attempts were rejected. See the [implementation review](REVIEW.md) for the checks on the published code.
 
 ## Run
 
