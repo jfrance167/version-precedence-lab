@@ -40,5 +40,6 @@
 /semver_lab/version.py -text
 /tasks/plan.md -text
 /tasks/todo.md -text
+/tests/cases.json -text
 /tests/test_cli.py -text
 /tests/test_model.py -text
